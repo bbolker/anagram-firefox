@@ -33,3 +33,9 @@ A temporary add-on is removed when Firefox restarts. A permanent install needs
 the extension to be signed at addons.mozilla.org ("unlisted" distribution).
 
 `timing.py` times the model on CPU. These estimates cannot establish authorship.
+
+## Licence
+
+The code in this repository is licensed under the GNU General Public License,
+version 3 (see `LICENSE`). This does not cover the Anagram detector code or
+weights, which are downloaded separately.
