@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; }
+body { max-width: 48rem; margin: 2rem auto; padding: 0 1rem; font: 16px/1.6 sans-serif; }
+#text { white-space: pre-wrap; }
+.human { background: light-dark(#cfe8f8, #12405c); }
+.AA { background: light-dark(#fde6b3, #6b4a00); }
+.AG { background: light-dark(#f7c9ae, #7a2e00); }
+.na { opacity: 0.5; }
+.note, #summary { font-size: 0.9rem; opacity: 0.8; }
